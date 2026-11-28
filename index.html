@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05281f" />
+    <title>Cocktail Planner Pro | Calcula el bar de tu evento sin desperdicios</title>
+    <meta
+      name="description"
+      content="Calcula cuántas botellas, frutas, hielo y latas necesitas para tu evento. Lista de compras organizada, presupuesto estimado y exportación en PDF y CSV. Pago único de 14,90 €."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Cocktail Planner Pro | Tu bar, calculado al detalle" />
+    <meta
+      property="og:description"
+      content="Indica invitados y duración, elige tus cócteles y obtén tu lista de compras con presupuesto estimado. Pago único, acceso inmediato."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Cocktail Planner Pro | Tu bar, calculado al detalle" />
+    <meta
+      name="twitter:description"
+      content="La forma más simple de calcular las compras de bebidas para tu próximo evento."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%230c4c3d'/%3E%3Cpath d='M9 11h26l-10.4 12.3v10.1l5.7 2.3H13.7l5.7-2.3V23.3L9 11Z' fill='%23f0c869'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Cocktail Planner Pro",
+        "description": "Aplicación web para calcular las bebidas e ingredientes de un evento, generar la lista de compras y estimar el presupuesto.",
+        "offers": {
+          "@type": "Offer",
+          "price": "14.90",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://pay.hotmart.com/I108669674F"
+        }
+      }
+    </script>
+    <script>document.documentElement.classList.add('js');</script>
+  </head>
+
+  <body>
+    <!-- Iconos (sprite SVG) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></symbol>
+        <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z" /><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12" /></symbol>
+        <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></symbol>
+        <symbol id="i-glass" viewBox="0 0 24 24"><path d="M8 22h8M12 11v11" /><path d="m19 3-7 8-7-8Z" /></symbol>
+        <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5.1" /></symbol>
+        <symbol id="i-euro" viewBox="0 0 24 24"><path d="M18 7c-1.1-1.2-2.7-2-4.5-2C10.5 5 8 7.7 8 12s2.5 7 5.5 7c1.8 0 3.4-.8 4.5-2M5 10h8M5 14h8" /></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" /></symbol>
+        <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" /><path d="m9 12 2 2 4-4" /></symbol>
+        <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" /></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" /></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Z" /><path d="m2 17 10 5 10-5M2 12l10 5 10-5" /></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z" /></symbol>
+        <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6M8 13h8M8 17h8" /></symbol>
+        <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" /></symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></symbol>
+        <symbol id="i-pie" viewBox="0 0 24 24"><path d="M21.2 15.9A10 10 0 1 1 8 2.8" /><path d="M22 12A10 10 0 0 0 12 2v10z" /></symbol>
+        <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z" /></symbol>
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div class="announcement-bar">
+      <div class="container announcement-inner">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <p>Oferta de lanzamiento: acceso por solo <strong>14,90 €</strong> <s>24,90 €</s></p>
+        <a class="announcement-link" href="#oferta">Ver oferta <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+      </div>
+    </div>
+
+    <header class="site-header" id="inicio">
+      <div class="container nav-wrap">
+        <a class="brand" href="#inicio" aria-label="Cocktail Planner Pro, inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44" aria-hidden="true">
+              <path d="M9 11h26l-10.4 12.3v10.1l5.7 2.3H13.7l5.7-2.3V23.3L9 11Z" />
+              <path d="M14.2 15h15.6l-2.5 3H16.7l-2.5-3Z" class="mark-highlight" />
+              <path d="m27.7 8.5 2.8-3.2 2.7 2.3-2.8 3.2-2.7-2.3Z" class="mark-highlight" />
+            </svg>
+          </span>
+          <span class="brand-name">Cocktail Planner <em>Pro</em></span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#demo">Demo</a>
+          <a href="#incluye">Qué incluye</a>
+          <a href="#preguntas">Preguntas</a>
+          <a class="nav-cta" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Comprar ahora <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+        </nav>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-menu-inner" aria-label="Navegación móvil">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#demo">Demo del producto</a>
+          <a href="#incluye">Qué incluye</a>
+          <a href="#oferta">Oferta</a>
+          <a href="#preguntas">Preguntas frecuentes</a>
+          <a class="button button-gold button-large" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Quiero mi acceso · 14,90 €</a>
+          <p class="mobile-menu-note"><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg> Pago único · Checkout seguro Hotmart</p>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-gold"><span class="eyebrow-line"></span> Planificador de bar para eventos</p>
+            <h1>Sabe exactamente <span class="accent">qué comprar</span> para el bar de tu evento.</h1>
+            <p class="hero-lead">
+              Indica invitados y duración, elige tus cócteles y obtén al instante tu lista de compras organizada, con presupuesto estimado. Sin adivinar y sin gastar de más.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-gold button-large" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Quiero mi acceso por 14,90 € <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+              <a class="button-ghost" href="#demo">Ver la demo <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+            </div>
+
+            <ul class="hero-trust" aria-label="Garantías de compra">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Pago único, sin mensualidad</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-bolt" /></svg> Acceso inmediato</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg> Checkout seguro Hotmart</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" role="img" aria-label="Vista ilustrativa del planificador con la lista de compras y el presupuesto de un evento de 48 invitados">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="app-window app-window-hero" aria-hidden="true">
+              <div class="app-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="app-title">Cocktail Planner <b>Pro</b></span>
+                <span class="app-tag">Ejemplo</span>
+              </div>
+              <ol class="app-steps">
+                <li class="done">Evento</li>
+                <li class="done">Cócteles</li>
+                <li class="done">Ingredientes</li>
+                <li class="active">Lista</li>
+                <li>Presupuesto</li>
+              </ol>
+              <div class="app-body">
+                <div class="app-head">
+                  <div>
+                    <small>Mi evento</small>
+                    <strong>Celebración de verano</strong>
+                  </div>
+                  <div class="meta-pills">
+                    <span><svg class="ic" aria-hidden="true"><use href="#i-users" /></svg> 48</span>
+                    <span><svg class="ic" aria-hidden="true"><use href="#i-clock" /></svg> 5 h</span>
+                  </div>
+                </div>
+
+                <div class="hero-cols">
+                  <div class="shop">
+                    <div class="shop-group">
+                      <div class="shop-title"><span>Destilados</span><em>6 botellas</em></div>
+                      <div class="shop-row is-done"><span class="box"><svg class="ic"><use href="#i-check" /></svg></span>Ron blanco<b>3 bot.</b></div>
+                      <div class="shop-row"><span class="box"></span>Ginebra<b>2 bot.</b></div>
+                      <div class="shop-row"><span class="box"></span>Tequila blanco<b>1 bot.</b></div>
+                    </div>
+                    <div class="shop-group">
+                      <div class="shop-title"><span>Frutas y hierbas</span><em>3 ítems</em></div>
+                      <div class="shop-row is-done"><span class="box"><svg class="ic"><use href="#i-check" /></svg></span>Limas<b>2 kg</b></div>
+                      <div class="shop-row"><span class="box"></span>Menta fresca<b>6 manojos</b></div>
+                    </div>
+                    <div class="shop-group">
+                      <div class="shop-title"><span>Hielo</span><em>15 kg</em></div>
+                      <div class="shop-row"><span class="box"></span>Cubos de hielo<b>5 bolsas</b></div>
+                    </div>
+                    <div class="shop-group">
+                      <div class="shop-title"><span>Mixers y refrescos</span><em>36 latas</em></div>
+                      <div class="shop-row"><span class="box"></span>Tónica<b>24 latas</b></div>
+                      <div class="shop-row"><span class="box"></span>Agua con gas<b>12 latas</b></div>
+                    </div>
+                  </div>
+
+                  <aside class="budget">
+                    <small>Presupuesto estimado</small>
+                    <strong>186,40 €</strong>
+                    <div class="bars">
+                      <span style="--w:50%;--c:var(--forest-700)"></span>
+                      <span style="--w:12%;--c:var(--gold)"></span>
+                      <span style="--w:10%;--c:#7fb59b"></span>
+                      <span style="--w:17%;--c:#c9d9cf"></span>
+                    </div>
+                    <ul class="legend">
+                      <li><i style="background:var(--forest-700)"></i>Destilados</li>
+                      <li><i style="background:var(--gold)"></i>Licores</li>
+                      <li><i style="background:#7fb59b"></i>Frutas</li>
+                      <li><i style="background:#c9d9cf"></i>Hielo y mixers</li>
+                    </ul>
+                    <div class="export-tags"><span>PDF</span><span>CSV</span><span>Compartir</span></div>
+                  </aside>
+                </div>
+              </div>
+            </div>
+
+            <div class="float-card float-a" aria-hidden="true">
+              <span class="float-ic"><svg class="ic"><use href="#i-clipboard" /></svg></span>
+              <div><small>Lista generada</small><strong>En pocos minutos</strong></div>
+            </div>
+            <div class="float-card float-b" aria-hidden="true">
+              <span class="float-ic"><svg class="ic"><use href="#i-book" /></svg></span>
+              <div><small>Incluye</small><strong>25 recetas</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INDICADORES -->
+      <section class="stats-strip" aria-label="Qué incluye el producto en cifras">
+        <div class="container stats-grid">
+          <div class="stat"><strong>25</strong><span>recetas profesionales</span></div>
+          <div class="stat"><strong>7</strong><span>categorías de compra</span></div>
+          <div class="stat"><strong>8</strong><span>monedas disponibles</span></div>
+          <div class="stat"><strong>PDF&nbsp;+&nbsp;CSV</strong><span>exportación de listas</span></div>
+        </div>
+      </section>
+
+      <!-- BENEFICIOS -->
+      <section class="section benefits" id="beneficios">
+        <div class="container">
+          <div class="center-intro reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Deja de calcular a ojo</p>
+            <h2>Organizar el bar no debería ser un dolor de cabeza.</h2>
+            <p>¿Cuánto hielo compro? ¿Alcanzarán las botellas? ¿Y si sobra demasiado? Cocktail Planner Pro responde por ti.</p>
+          </div>
+
+          <div class="benefit-grid">
+            <article class="card benefit-card reveal">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-clock" /></svg></span>
+              <h3>Ahorra tiempo</h3>
+              <p>Olvida los cálculos manuales y los “más o menos”. El planificador hace las cuentas por ti en minutos.</p>
+            </article>
+            <article class="card benefit-card reveal" style="--d:80ms">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-leaf" /></svg></span>
+              <h3>Reduce desperdicios</h3>
+              <p>Compra lo que realmente necesitas, convertido en botellas, latas, bolsas y paquetes reales.</p>
+            </article>
+            <article class="card benefit-card reveal" style="--d:160ms">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-layers" /></svg></span>
+              <h3>Todo organizado</h3>
+              <p>Tu lista queda separada en 7 categorías, con presupuesto estimado y lista para exportar o compartir.</p>
+            </article>
+          </div>
+
+          <div class="beforeafter reveal">
+            <div class="ba-col ba-before">
+              <span class="ba-label">Antes</span>
+              <ul>
+                <li><span class="mark mark-x" aria-hidden="true">×</span> ¿Cuántas botellas necesito?</li>
+                <li><span class="mark mark-x" aria-hidden="true">×</span> ¿Y si falta hielo a mitad de la fiesta?</li>
+                <li><span class="mark mark-x" aria-hidden="true">×</span> ¿Cuánto voy a gastar en total?</li>
+              </ul>
+            </div>
+            <div class="ba-arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow" /></svg></div>
+            <div class="ba-col ba-after">
+              <span class="ba-label">Después</span>
+              <ul>
+                <li><span class="mark" aria-hidden="true"><svg class="ic"><use href="#i-check" /></svg></span> Lista exacta para comprar</li>
+                <li><span class="mark" aria-hidden="true"><svg class="ic"><use href="#i-check" /></svg></span> Presupuesto bajo control</li>
+                <li><span class="mark" aria-hidden="true"><svg class="ic"><use href="#i-check" /></svg></span> Más tiempo para disfrutar</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="inline-cta reveal">
+            <a class="button button-primary button-large" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Quiero organizar mi bar <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO FUNCIONA -->
+      <section class="section how" id="como-funciona">
+        <div class="container">
+          <div class="center-intro reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Simple, rápido y práctico</p>
+            <h2>De “no sé cuánto comprar” a “ya está todo listo”.</h2>
+            <p>Solo necesitas responder unas preguntas. El planificador hace el resto.</p>
+          </div>
+
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step-num">01</span>
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar" /></svg></span>
+              <h3>Describe tu evento</h3>
+              <p>Indica cuántos invitados tendrás, la duración y el tipo de celebración.</p>
+            </li>
+            <li class="step reveal" style="--d:80ms">
+              <span class="step-num">02</span>
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-glass" /></svg></span>
+              <h3>Elige tus cócteles</h3>
+              <p>Selecciona opciones con o sin alcohol y define qué se servirá más.</p>
+            </li>
+            <li class="step reveal" style="--d:160ms">
+              <span class="step-num">03</span>
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-cart" /></svg></span>
+              <h3>Recibe tu lista</h3>
+              <p>Ingredientes calculados y convertidos en botellas, latas, bolsas y paquetes.</p>
+            </li>
+            <li class="step reveal" style="--d:240ms">
+              <span class="step-num">04</span>
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-share" /></svg></span>
+              <h3>Compra y comparte</h3>
+              <p>Marca lo que ya compraste y comparte tu lista. Así de fácil.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- DEMO -->
+      <section class="section demo" id="demo">
+        <div class="container">
+          <div class="center-intro on-dark reveal">
+            <p class="eyebrow eyebrow-gold"><span class="eyebrow-line"></span> Mira cómo funciona</p>
+            <h2>Así se siente planificar con Cocktail Planner Pro.</h2>
+            <p>Recorre cada paso de la herramienta con un evento de ejemplo: 48 invitados, 5 horas.</p>
+          </div>
+
+          <div class="demo-grid reveal">
+            <div class="demo-tabs" role="tablist" aria-label="Pasos de la demostración" aria-orientation="vertical">
+              <button class="demo-tab is-active" role="tab" id="tab-evento" aria-selected="true" aria-controls="panel-evento" type="button">
+                <span class="tab-num">1</span><span class="tab-text"><strong>Configura tu evento</strong><small>Invitados, duración y tipo</small></span>
+              </button>
+              <button class="demo-tab" role="tab" id="tab-cocteles" aria-selected="false" aria-controls="panel-cocteles" tabindex="-1" type="button">
+                <span class="tab-num">2</span><span class="tab-text"><strong>Selecciona cócteles</strong><small>Con y sin alcohol</small></span>
+              </button>
+              <button class="demo-tab" role="tab" id="tab-ingredientes" aria-selected="false" aria-controls="panel-ingredientes" tabindex="-1" type="button">
+                <span class="tab-num">3</span><span class="tab-text"><strong>Calcula ingredientes</strong><small>De cantidades a unidades reales</small></span>
+              </button>
+              <button class="demo-tab" role="tab" id="tab-lista" aria-selected="false" aria-controls="panel-lista" tabindex="-1" type="button">
+                <span class="tab-num">4</span><span class="tab-text"><strong>Lista de compras</strong><small>Organizada por categorías</small></span>
+              </button>
+              <button class="demo-tab" role="tab" id="tab-presupuesto" aria-selected="false" aria-controls="panel-presupuesto" tabindex="-1" type="button">
+                <span class="tab-num">5</span><span class="tab-text"><strong>Presupuesto estimado</strong><small>Total y desglose</small></span>
+              </button>
+            </div>
+
+            <div class="app-window demo-window">
+              <div class="app-bar">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="app-title">Cocktail Planner <b>Pro</b></span>
+                <span class="app-tag">Datos de ejemplo</span>
+              </div>
+
+              <!-- 1 Evento -->
+              <div class="panel is-active" role="tabpanel" id="panel-evento" aria-labelledby="tab-evento" tabindex="0">
+                <h3 class="panel-title">Planifica tu evento</h3>
+                <p class="panel-sub">Cuéntanos lo básico y el planificador calcula el resto.</p>
+                <div class="form-grid">
+                  <div class="field field-wide"><small>Nombre del evento</small><strong>Celebración de verano</strong></div>
+                  <div class="field"><small>Invitados</small><strong><svg class="ic" aria-hidden="true"><use href="#i-users" /></svg> 48</strong></div>
+                  <div class="field"><small>Duración</small><strong><svg class="ic" aria-hidden="true"><use href="#i-clock" /></svg> 5 horas</strong></div>
+                  <div class="field field-wide"><small>Tipo de celebración</small>
+                    <div class="chip-row"><span class="chip">Cumpleaños</span><span class="chip is-on">Fiesta de verano</span><span class="chip">Boda</span><span class="chip">Reunión</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2 Cócteles -->
+              <div class="panel" role="tabpanel" id="panel-cocteles" aria-labelledby="tab-cocteles" tabindex="0" hidden>
+                <h3 class="panel-title">Elige qué servir</h3>
+                <p class="panel-sub">3 cócteles seleccionados · incluye opciones sin alcohol.</p>
+                <div class="cocktail-grid">
+                  <div class="cocktail is-on"><span class="c-check"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span><svg class="ic c-ic" aria-hidden="true"><use href="#i-glass" /></svg><strong>Mojito</strong><small>Con alcohol</small></div>
+                  <div class="cocktail is-on"><span class="c-check"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span><svg class="ic c-ic" aria-hidden="true"><use href="#i-glass" /></svg><strong>Margarita</strong><small>Con alcohol</small></div>
+                  <div class="cocktail is-on"><span class="c-check"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span><svg class="ic c-ic" aria-hidden="true"><use href="#i-glass" /></svg><strong>Gin Tonic</strong><small>Con alcohol</small></div>
+                  <div class="cocktail"><svg class="ic c-ic" aria-hidden="true"><use href="#i-glass" /></svg><strong>Daiquiri</strong><small>Con alcohol</small></div>
+                  <div class="cocktail"><svg class="ic c-ic" aria-hidden="true"><use href="#i-glass" /></svg><strong>Moscow Mule</strong><small>Con alcohol</small></div>
+                  <div class="cocktail"><svg class="ic c-ic" aria-hidden="true"><use href="#i-leaf" /></svg><strong>Mojito sin alcohol</strong><small>Sin alcohol</small></div>
+                </div>
+              </div>
+
+              <!-- 3 Ingredientes -->
+              <div class="panel" role="tabpanel" id="panel-ingredientes" aria-labelledby="tab-ingredientes" tabindex="0" hidden>
+                <h3 class="panel-title">Ingredientes calculados</h3>
+                <p class="panel-sub">Del volumen necesario a lo que de verdad compras.</p>
+                <div class="calc-table" role="table" aria-label="Cálculo de ingredientes de ejemplo">
+                  <div class="calc-head" role="row"><span role="columnheader">Ingrediente</span><span role="columnheader">Necesario</span><span role="columnheader">A comprar</span></div>
+                  <div class="calc-row" role="row"><span role="cell">Ron blanco</span><span role="cell">1.850 ml</span><b role="cell">3 botellas</b></div>
+                  <div class="calc-row" role="row"><span role="cell">Ginebra</span><span role="cell">1.200 ml</span><b role="cell">2 botellas</b></div>
+                  <div class="calc-row" role="row"><span role="cell">Limas</span><span role="cell">1,7 kg</span><b role="cell">2 kg</b></div>
+                  <div class="calc-row" role="row"><span role="cell">Hielo</span><span role="cell">14 kg</span><b role="cell">5 bolsas</b></div>
+                  <div class="calc-row" role="row"><span role="cell">Agua tónica</span><span role="cell">8 L</span><b role="cell">24 latas</b></div>
+                </div>
+              </div>
+
+              <!-- 4 Lista -->
+              <div class="panel" role="tabpanel" id="panel-lista" aria-labelledby="tab-lista" tabindex="0" hidden>
+                <h3 class="panel-title">Tu lista de compras</h3>
+                <p class="panel-sub">Marca lo que ya compraste. Exportable en PDF y CSV.</p>
+                <div class="shop shop-demo">
+                  <div class="shop-group">
+                    <div class="shop-title"><span>Destilados</span><em>6 botellas</em></div>
+                    <label class="shop-row"><input type="checkbox" checked /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Ron blanco<b>3 botellas</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Ginebra<b>2 botellas</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Tequila blanco<b>1 botella</b></label>
+                  </div>
+                  <div class="shop-group">
+                    <div class="shop-title"><span>Frutas y hierbas</span><em>3 ítems</em></div>
+                    <label class="shop-row"><input type="checkbox" checked /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Limas<b>2 kg</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Limones<b>1 kg</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Menta fresca<b>6 manojos</b></label>
+                  </div>
+                  <div class="shop-group">
+                    <div class="shop-title"><span>Hielo y mixers</span><em>3 ítems</em></div>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Cubos de hielo<b>5 bolsas</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Agua tónica<b>24 latas</b></label>
+                    <label class="shop-row"><input type="checkbox" /><span class="box"><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg></span>Agua con gas<b>12 latas</b></label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5 Presupuesto -->
+              <div class="panel" role="tabpanel" id="panel-presupuesto" aria-labelledby="tab-presupuesto" tabindex="0" hidden>
+                <h3 class="panel-title">Presupuesto estimado</h3>
+                <p class="panel-sub">Ejemplo en euros. Disponible en 8 monedas.</p>
+                <div class="budget-panel">
+                  <div class="budget-total"><small>Total estimado</small><strong>186,40 €</strong></div>
+                  <ul class="budget-lines">
+                    <li><span>Destilados</span><b>94,00 €</b><i style="--w:100%"></i></li>
+                    <li><span>Mixers y refrescos</span><b>32,40 €</b><i style="--w:34%"></i></li>
+                    <li><span>Licores y siropes</span><b>22,90 €</b><i style="--w:24%"></i></li>
+                    <li><span>Hielo</span><b>19,50 €</b><i style="--w:21%"></i></li>
+                    <li><span>Frutas y hierbas</span><b>17,60 €</b><i style="--w:19%"></i></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="demo-note">Vista ilustrativa con datos de ejemplo. Las cantidades reales dependen de tu evento.</p>
+        </div>
+      </section>
+
+      <!-- RECURSOS -->
+      <section class="section features" id="incluye">
+        <div class="container">
+          <div class="center-intro reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Qué incluye</p>
+            <h2>Todo lo que necesitas para planificar tu bar.</h2>
+            <p>Herramientas pensadas para que compres mejor, con menos esfuerzo.</p>
+          </div>
+
+          <div class="bento">
+            <article class="card bento-card bento-wide reveal">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-book" /></svg></span>
+              <div class="big-num">25</div>
+              <h3>Recetas profesionales</h3>
+              <p>Clásicos y opciones para todos los gustos, con y sin alcohol, listas para calcular según tus invitados.</p>
+            </article>
+            <article class="card bento-card reveal" style="--d:80ms">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-layers" /></svg></span>
+              <div class="big-num">7</div>
+              <h3>Categorías de compra</h3>
+              <p>Ingredientes organizados por categoría para comprar más rápido.</p>
+            </article>
+            <article class="card bento-card reveal">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-globe" /></svg></span>
+              <div class="big-num">8</div>
+              <h3>Monedas disponibles</h3>
+              <p>Estima tu presupuesto en la moneda que uses.</p>
+            </article>
+            <article class="card bento-card reveal" style="--d:80ms">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-download" /></svg></span>
+              <h3>Exportación en PDF y CSV</h3>
+              <p>Descarga tu lista para imprimirla o abrirla en una hoja de cálculo.</p>
+            </article>
+            <article class="card bento-card reveal" style="--d:160ms">
+              <span class="icon-tile"><svg class="ic" aria-hidden="true"><use href="#i-share" /></svg></span>
+              <h3>Comparte tus listas</h3>
+              <p>Envía la lista a quien te ayude con las compras y marca lo ya comprado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- OFERTA -->
+      <section class="section offer" id="oferta">
+        <div class="container">
+          <div class="offer-card reveal">
+            <div class="offer-copy">
+              <span class="offer-badge">Oferta de lanzamiento</span>
+              <h2>Un solo pago. Tu próximo evento, mucho más fácil.</h2>
+              <p>Accede a Cocktail Planner Pro y prepara tu lista de compras en minutos, sabiendo exactamente qué necesitas.</p>
+              <ul class="offer-list">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> 25 recetas profesionales</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Lista de compras en 7 categorías</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Presupuesto estimado en 8 monedas</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Exportación en PDF y CSV</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Compartir listas</li>
+              </ul>
+            </div>
+
+            <div class="price-card">
+              <p class="price-label">Precio promocional</p>
+              <p class="old-price">Antes <s>24,90 €</s></p>
+              <p class="current-price"><span class="amount">14,90</span><span class="cur">€</span></p>
+              <span class="save-pill">Ahorras un 40%</span>
+              <ul class="price-points">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Pago único</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Sin mensualidad</li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Acceso inmediato</li>
+              </ul>
+              <a class="button button-gold button-xl full-width" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Quiero mi acceso ahora <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+              <p class="secure-note"><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg> Checkout seguro procesado por Hotmart</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="preguntas">
+        <div class="container faq-wrap">
+          <div class="center-intro reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Todo claro antes de empezar</p>
+            <h2>Preguntas frecuentes</h2>
+          </div>
+
+          <div class="faq-list reveal">
+            <div class="faq-item is-open">
+              <h3><button class="faq-q" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1">¿Qué recibiré al comprar?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Acceso inmediato a Cocktail Planner Pro, una herramienta online para calcular y organizar las compras de bebidas e ingredientes de tu evento.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">¿Es un pago único o una suscripción?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>Es un pago único de 14,90 € (precio promocional; antes 24,90 €). No hay mensualidad.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">¿Puedo usarlo para cualquier tipo de evento?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>Sí. Puedes usarlo para cumpleaños, bodas, cenas, reuniones, eventos corporativos y cualquier celebración con invitados.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">¿Necesito saber de coctelería?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>No. El planificador te guía paso a paso y convierte tus elecciones en una lista de compras fácil de entender.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">¿Puedo guardar o compartir mi lista?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>Sí. Puedes exportar tu lista en PDF o CSV y compartirla con quien te ayude con las compras.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6">¿El pago es seguro?<span class="faq-icon"><svg class="ic" aria-hidden="true"><use href="#i-plus" /></svg></span></button></h3>
+              <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div><p>Sí. El pago se procesa en el checkout oficial de Hotmart, con los métodos de pago disponibles para tu región.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="final-cta">
+        <div class="container final-inner reveal">
+          <p class="eyebrow eyebrow-gold"><span class="eyebrow-line"></span> Planifica con calma</p>
+          <h2>Haz que las compras sean la parte fácil de la fiesta.</h2>
+          <p class="final-lead">Calcula, organiza y compra con seguridad. Tu bar listo en minutos.</p>
+          <a class="button button-gold button-xl" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer">Quiero mi acceso por 14,90 € <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          <ul class="hero-trust final-trust">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check" /></svg> Pago único</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-bolt" /></svg> Acceso inmediato</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg> Checkout seguro Hotmart</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <a class="brand footer-brand" href="#inicio" aria-label="Cocktail Planner Pro, volver al inicio">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M9 11h26l-10.4 12.3v10.1l5.7 2.3H13.7l5.7-2.3V23.3L9 11Z" /><path d="M14.2 15h15.6l-2.5 3H16.7l-2.5-3Z" class="mark-highlight" /></svg></span>
+          <span class="brand-name">Cocktail Planner <em>Pro</em></span>
+        </a>
+        <p>Planifica tu bar. Disfruta tu evento.</p>
+        <nav class="footer-nav" aria-label="Enlaces del pie de página">
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#incluye">Qué incluye</a>
+          <a href="#oferta">Oferta</a>
+          <a href="#preguntas">Preguntas</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Cocktail Planner Pro. Todos los derechos reservados.</span>
+        <span>Planifica con responsabilidad. Ofrece siempre agua y opciones sin alcohol.</span>
+      </div>
+    </footer>
+
+    <div class="mobile-sticky-cta" aria-hidden="true">
+      <div class="sticky-price"><small>Precio promocional</small><strong>14,90 € <s>24,90 €</s></strong></div>
+      <a class="button button-gold" href="https://pay.hotmart.com/I108669674F" data-checkout target="_blank" rel="noopener noreferrer" tabindex="-1">Comprar ahora <svg class="ic" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
